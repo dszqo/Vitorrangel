@@ -44,3 +44,18 @@ body[data-page="home"] .hero .title{font-size:clamp(2.6rem,5vw,4.6rem);line-heig
 
 /* Compatibilidade de links para a seção de avaliações */
 .section-anchor{display:block;height:0;scroll-margin-top:90px}
+
+/* Aviso compacto, com escolhas equivalentes; preserva o deslocamento do WhatsApp. */
+@media(max-width:620px){
+  .consent-panel{padding:12px 14px;gap:10px}
+  .consent-panel h2{font-size:1.25rem}
+  .consent-panel p{margin-top:4px;font-size:.82rem;line-height:1.42}
+}
+@media(max-width:440px) and (max-height:720px){
+  body[data-page="exterior"] .header-inner{height:64px}
+  body[data-page="exterior"] .subhero{padding-top:18px}
+  body[data-page="exterior"] .subhero .eyebrow{margin-bottom:8px}
+  body[data-page="exterior"] .subhero .title{font-size:clamp(2.1rem,9vw,2.4rem);line-height:1.02}
+  body[data-page="exterior"] .subhero .lede{margin-top:12px;font-size:.94rem;line-height:1.42}
+  body[data-page="exterior"] .subhero .actions{margin-top:14px;gap:9px}
+}
