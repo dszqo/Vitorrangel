@@ -84,6 +84,7 @@
   else if(!choice)showPanel(true);
 
   document.querySelectorAll('a[href^="https://wa.me/5511964787505"]').forEach(link=>{
+    link.target='_blank';link.rel='noopener';
     link.addEventListener('click',()=>{
       // Conversão legada: primeiro clique de contato na sessão, não agendamento nem sessão realizada.
       if(!prod || !commercial || choice!=='granted' || !tagLoaded || clickRecorded)return;
